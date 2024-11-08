@@ -12,11 +12,17 @@ I'll help extract and format the data from the reading meetings, starting from t
 * date: 2024-11-01
 * location: SP107 Room F3.20
 ---
+
 (Aristotle meets Frege)
+
 ---
+
 (Actual and Potential Infinity)
+
 ---
+
 ??? (we're missing some meetings, we know of our last 3, and we're at 27th, so there's 4 missing)
+
 ---
 * Reading #20
 * Structuralism in Mathematics: Modal Set-Theoretic Structuralism
