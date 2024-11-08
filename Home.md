@@ -42,6 +42,7 @@ I'll help extract and format the data from the reading meetings, starting from t
 * date: 2023-12-15
 * location: G3.02 (SP 904)
 ---
+(done)
 * Reading #17
 * Structuralism in Mathematics
 * Structuralism-in-Mathematics
@@ -98,18 +99,21 @@ I'll help extract and format the data from the reading meetings, starting from t
 * date: 2021-04-16
 * location: [Not specified in text]
 ---
+done
 * Reading #7
 * Conceptions of the Continuum
 * Conceptions-of-the-Continuum
 * date: 2021-02-19
 * location: [Not specified in text]
 ---
+done
 * Reading #6
 * Gödel's Incompleteness Theorems, Free Will and Mathematical Thought
 * Godels-Incompleteness-Theorems-Free-Will-and-Mathematical-Thought
 * date: 2021-02-05
 * location: [Not specified in text]
 ---
+done
 * Reading #5
 * Why Philosophers Should Care about Computational Complexity
 * Why-Philosophers-Should-Care-about-Computational-Complexity
