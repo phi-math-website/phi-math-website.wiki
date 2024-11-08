@@ -3,22 +3,6 @@ Extracted data for quicker copy-paste for the carry over from the google sites t
 
 I'll help extract and format the data from the reading meetings, starting from the most recent one (Reading 20) going backwards. I'll format each entry according to your specified structure.
 
-
-
----
-* Reading #27
-* Why be a Height Potentialist?
-* Why-be-a-Height-Potentialist
-* date: 2024-11-01
-* location: SP107 Room F3.20
----
-
-(Aristotle meets Frege)
-
----
-
-(Actual and Potential Infinity)
-
 ---
 
 ??? (we're missing some meetings, we know of our last 3, and we're at 27th, so there's 4 missing)
