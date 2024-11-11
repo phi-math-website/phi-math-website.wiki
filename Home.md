@@ -33,12 +33,14 @@ I'll help extract and format the data from the reading meetings, starting from t
 * date: 2023-12-01
 * location: Science Park B1.19M
 ---
+done
 * Reading #16
 * Responses to Higher-Order Logic
 * Responses-to-Higher-Order-Logic
 * date: 2023-11-10
 * location: Science Park A1.06
 ---
+done
 ??(again, jumping to 2023 based on October 12th falling on Thursday, the stated week-day)
 * Reading #15
 * Philosophy of Higher Order Logic
@@ -46,18 +48,21 @@ I'll help extract and format the data from the reading meetings, starting from t
 * date: 2023-10-12
 * location: Science Park 904 B1.19D
 ---
+done
 * Reading #13
 * Basics of Mereology
 * Basics-of-Mereology
 * date: 2022-05-12
 * location: Science Park B1.19A
 ---
+done
 * Reading #12
 * Mathematical Intuition
 * Mathematical-Intuition
 * date: 2022-04-21
 * location: Science Park B1.13D
 ---
+done
 * Reading #11
 * Mathematical Intuition
 * Mathematical-Intuition
