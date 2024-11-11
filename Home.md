@@ -20,6 +20,7 @@ I'll help extract and format the data from the reading meetings, starting from t
 * date: 2024-01-26
 * location: B0.209 (SP 904)
 ---
+done
 * Reading #18
 * Structuralism in Mathematics: Categories
 * Structuralism-in-Mathematics-Categories
