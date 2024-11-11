@@ -64,12 +64,14 @@ I'll help extract and format the data from the reading meetings, starting from t
 * date: 2022-04-07
 * location: Science Park B1.19C
 ---
+done
 * Reading #10
 * Mathematical Intuition
 * Mathematical-Intuition
 * date: 2022-03-11
 * location: Science Park B1.19H
 ---
+done
 ??(also missing data for year. Assuming 2022 based on January 25th falling gon Friday, similar for the following)
 * Reading #9
 * The Philosophical Misconceptions of the Incompleteness Theorem
@@ -77,6 +79,7 @@ I'll help extract and format the data from the reading meetings, starting from t
 * date: 2022-02-25
 * location: [Not specified in text]
 ---
+done
 * Reading #8
 * Wang's Paradox; Dummet's Case against Strict Finitism
 * Wangs-Paradox-Dummets-Case-against-Strict-Finitism
